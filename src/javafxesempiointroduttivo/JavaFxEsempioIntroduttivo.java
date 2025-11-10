@@ -22,7 +22,10 @@ public class JavaFxEsempioIntroduttivo extends Application {
         Label label = new Label("Inserisci il tuo nome:");
         TextField textField = new TextField();
         Button button = new Button("Saluta");
-    
+        
+        //modifiche 
+        Button button2;
+     
         
         
         // --- 2. Evento del bottone ---
