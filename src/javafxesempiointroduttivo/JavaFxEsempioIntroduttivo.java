@@ -25,6 +25,9 @@ public class JavaFxEsempioIntroduttivo extends Application {
         
         //modifiche 
         Button button2;
+        
+        Button button50;
+       
      
         
         
